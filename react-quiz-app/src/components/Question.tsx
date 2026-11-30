@@ -17,7 +17,7 @@ export function Question({
     <div className="question">
       <p>{question.question}</p>
       {question.options.map((option, i) => (
-        // Maps each answer option to a ui element row
+        // Maps each answer option to a selectable ui element row
         <div
           onClick={() => onAnswerQuestion(i)}
           key={i}
